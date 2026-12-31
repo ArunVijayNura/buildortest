@@ -2,7 +2,7 @@
 
 **Build it now, or test it first?** RICE puts ideas in order. BuildOrTest also says which ones need a cheap test before anyone builds them, and which do not.
 
-[![CI](https://github.com/ArunVijayNura/buildortest/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/buildortest/actions/workflows/ci.yml)
+**[▶ Try it live](https://buildortest.streamlit.app/)** · [![CI](https://github.com/ArunVijayNura/buildortest/actions/workflows/ci.yml/badge.svg)](https://github.com/ArunVijayNura/buildortest/actions/workflows/ci.yml)
 
 ![Planning a quarter](docs/img/demo.png)
 
